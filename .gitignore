@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Large or temporary files
+*.log
+*.tmp
+
+# Model files - remove this if you must submit models
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# Large datasets - remove this if dataset must be submitted
+data/raw/
+datasets/
